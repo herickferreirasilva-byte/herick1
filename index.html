@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herick Ferreira da Silva - Desenvolvedor</title>
+    <!-- Inclui o Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configuração do Tailwind para usar o modo escuro e a fonte Inter (padrão) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        'background-dark': '#1e293b', // Slate-800
+                        'card-dark': '#334155',      // Slate-700
+                        'text-light': '#f8fafc',     // Slate-50
+                        'accent-blue': '#3b82f6',    // Blue-500
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Link para ícones (Font Awesome) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        xintegrity="sha512-SnH5WK+bZxgPHs44uWIX+LLMDJ8K2A2jJzG24K2T2Nn/v4Gg5uW2aW2Cq4N9D+5eR1e8A6K/gQ5rE2mP1aQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="bg-background-dark font-sans text-text-light antialiased">
+
+    <!-- Container principal com largura máxima e centralizado -->
+    <div class="mx-auto max-w-6xl">
+
+        <!-- Navegação Fixa (Sticky Nav) -->
+        <nav
+            class="sticky top-0 z-10 bg-background-dark/95 backdrop-blur-sm shadow-xl rounded-b-xl py-4 transition-all duration-300 ease-in-out">
+            <ul class="flex justify-center flex-wrap gap-4 sm:gap-8 text-sm font-medium">
+                <li><a href="#sobre"
+                        class="hover:text-accent-blue transition-colors duration-200 p-2 rounded-lg">Sobre mim</a></li>
+                <li><a href="#formacao"
+                        class="hover:text-accent-blue transition-colors duration-200 p-2 rounded-lg">Formação</a></li>
+                <li><a href="#cursos"
+                        class="hover:text-accent-blue transition-colors duration-200 p-2 rounded-lg">Aprendizado</a></li>
+                <li><a href="#projetos"
+                        class="hover:text-accent-blue transition-colors duration-200 p-2 rounded-lg">Projetos</a></li>
+                <li><a href="#contato"
+                        class="hover:text-accent-blue transition-colors duration-200 p-2 rounded-lg">Contato</a></li>
+            </ul>
+        </nav>
+
+        <!-- Header - Perfil -->
+        <header class="py-16 px-4 text-center">
+            <div class="mb-6">
+                <!-- Foto de Perfil (Atualizada para image_bdfafe.png) -->
+                <img src="img/herick" alt="Foto profissional do Herick"
+                    class="mx-auto w-44 h-44 object-cover rounded-full border-4 border-accent-blue shadow-2xl transition-transform duration-300 hover:scale-105"
+                    onerror="this.onerror=null; this.src='https://placehold.co/180x180/7e22ce/ffffff?text=H'">
+            </div>
+            <h1 class="text-5xl sm:text-6xl font-extrabold mb-2 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-indigo-500">
+                Herick Ferreira da Silva
+            </h1>
+            <h2 class="text-xl sm:text-2xl font-light text-slate-300">
+                Estudante de Desenvolvimento | Futuro Programador Full-Stack
+            </h2>
+        </header>
+
+        <!-- Main Content -->
+        <main class="space-y-16 px-6 pb-16">
+            <!-- Função para criar blocos de conteúdo com estilo de card -->
+            <div id="content-blocks-container" class="space-y-12">
+                
+                <!-- Sobre Mim -->
+                <section id="sobre" class="bg-card-dark p-8 rounded-2xl shadow-xl border-t-4 border-accent-blue/50 transition duration-300 hover:shadow-2xl hover:shadow-accent-blue/20">
+                    <h3 class="text-3xl font-bold mb-4 text-accent-blue">Sobre Mim</h3>
+                    <p class="text-slate-200 leading-relaxed">
+                        Olá! Meu nome é Herick Ferreira da Silva. Tenho 15 anos e sou estudante em período integral, com um foco crescente em <strong class="font-semibold text-text-light">Desenvolvimento de Software</strong>. Estou em busca constante de conhecimento e experiência na área de tecnologia. 
+                        Ano que vem, pretendo mudar para o turno da noite para otimizar meu tempo e me dedicar mais a projetos práticos e ao aprendizado aprofundado. Além dos estudos, busco iniciativas que me ajudem a aprender e crescer profissionalmente desde cedo.
+                    </p>
+                </section>
+
+                <!-- Formação -->
+                <section id="formacao" class="bg-card-dark p-8 rounded-2xl shadow-xl border-t-4 border-emerald-400/50 transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-3xl font-bold mb-4 text-emerald-400">Formação</h3>
+                    <div class="flex items-start space-x-4">
+                        <i class="fas fa-graduation-cap text-3xl text-emerald-400 mt-1 hidden sm:block"></i>
+                        <p class="text-slate-200 leading-relaxed">
+                            No momento, estou cursando o ensino médio em um colégio integral, o que me proporciona uma base de conhecimento sólida e intensa. Acredito que essa disciplina e rotina são essenciais para o sucesso na área da programação, onde o aprendizado contínuo é fundamental.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- Cursos e Aprendizado -->
+                <section id="cursos" class="bg-card-dark p-8 rounded-2xl shadow-xl border-t-4 border-yellow-400/50 transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-3xl font-bold mb-4 text-yellow-400">Cursos e Aprendizado</h3>
+                    <p class="text-slate-200 mb-6 leading-relaxed">
+                        Tenho me dedicado a aprender linguagens de programação e ferramentas essenciais para a carreira:
+                    </p>
+                    <div class="flex flex-wrap gap-4 justify-center sm:justify-start">
+                        <!-- Pill de Tecnologia -->
+                        <span class="inline-flex items-center bg-blue-600/20 text-blue-300 text-sm font-medium px-3 py-1.5 rounded-full">
+                            <i class="fab fa-python mr-2"></i> Python (Lógica de Programação)
+                        </span>
+                        <span class="inline-flex items-center bg-yellow-600/20 text-yellow-300 text-sm font-medium px-3 py-1.5 rounded-full">
+                            <i class="fab fa-js-square mr-2"></i> JavaScript (Web Interativo)
+                        </span>
+                        <span class="inline-flex items-center bg-red-600/20 text-red-300 text-sm font-medium px-3 py-1.5 rounded-full">
+                            <i class="fab fa-html5 mr-2"></i> HTML5/CSS3 (Estrutura e Estilo)
+                        </span>
+                    </div>
+                    <p class="mt-6 text-slate-300 italic">
+                        <i class="fas fa-arrow-right text-accent-blue mr-2"></i> Próximas metas de estudo: React, Node.js e desenvolvimento Full-Stack.
+                    </p>
+                </section>
+                
+                <!-- Projetos -->
+                <section id="projetos" class="bg-card-dark p-8 rounded-2xl shadow-xl border-t-4 border-purple-400/50 transition duration-300 hover:shadow-2xl">
+                    <h3 class="text-3xl font-bold mb-6 text-purple-400">Projetos</h3>
+                    <p class="text-slate-200 mb-8">
+                        Aqui estão alguns dos projetos práticos que desenvolvi, aplicando os conhecimentos adquiridos em Python, JavaScript e desenvolvimento web.
+                    </p>
+
+                    <!-- Grid de Projetos (Cards) -->
+                    <div class="grid md:grid-cols-2 gap-8">
+                        
+                        <!-- Projeto 1: Recomendador de Filmes (NOVO) -->
+                        <div class="bg-slate-700 p-6 rounded-xl shadow-lg hover:shadow-purple-500/30 transition duration-300 transform hover:-translate-y-1">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-film text-3xl text-purple-400 mr-4"></i>
+                                <h4 class="text-xl font-semibold text-text-light">Recomendador de Filmes</h4>
+                            </div>
+                            <p class="text-slate-400 mb-4 text-sm">
+                                Aplicação desenvolvida em Python que utiliza lógica para sugerir filmes, com base em filtros de gênero e popularidade, demonstrando habilidades em tratamento de dados e algoritmos de recomendação.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs font-mono bg-purple-900/50 text-purple-300 px-2 py-1 rounded">Python</span>
+                                <a href="LINK_DO_PROJETO_NO_GITHUB" target="_blank" rel="noopener noreferrer" 
+                                   class="text-accent-blue hover:underline font-medium text-sm transition-colors duration-200">
+                                    Ver no GitHub <i class="fas fa-external-link-alt ml-1 text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Projeto 2: Páginas Web Responsivas (NOVO) -->
+                        <div class="bg-slate-700 p-6 rounded-xl shadow-lg hover:shadow-purple-500/30 transition duration-300 transform hover:-translate-y-1">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-globe text-3xl text-purple-400 mr-4"></i>
+                                <h4 class="text-xl font-semibold text-text-light">Portfólios e Páginas Estáticas</h4>
+                            </div>
+                            <p class="text-slate-400 mb-4 text-sm">
+                                Coleção de projetos web de menor escala (landing pages, sites pessoais) criados com foco em design responsivo (Mobile-First), estética moderna e uso eficiente de HTML/CSS e Tailwind CSS.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs font-mono bg-indigo-900/50 text-indigo-300 px-2 py-1 rounded">HTML/CSS/Tailwind</span>
+                                <a href="LINK_DO_PROJETO_NO_GITHUB" target="_blank" rel="noopener noreferrer" 
+                                   class="text-accent-blue hover:underline font-medium text-sm transition-colors duration-200">
+                                    Ver no GitHub <i class="fas fa-external-link-alt ml-1 text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Projeto 3: Mini Game JS (MANTIDO) -->
+                        <div class="bg-slate-700 p-6 rounded-xl shadow-lg hover:shadow-purple-500/30 transition duration-300 transform hover:-translate-y-1">
+                            <div class="flex items-center mb-3">
+                                <i class="fas fa-gamepad text-3xl text-purple-400 mr-4"></i>
+                                <h4 class="text-xl font-semibold text-text-light">Jogo da Memória Simples</h4>
+                            </div>
+                            <p class="text-slate-400 mb-4 text-sm">
+                                Pequeno jogo interativo desenvolvido em JavaScript puro, explorando manipulação do DOM e lógica de jogo.
+                            </p>
+                            <div class="flex justify-between items-center">
+                                <span class="text-xs font-mono bg-yellow-900/50 text-yellow-300 px-2 py-1 rounded">JavaScript</span>
+                                <a href="LINK_DO_PROJETO_NO_GITHUB" target="_blank" rel="noopener noreferrer" 
+                                   class="text-accent-blue hover:underline font-medium text-sm transition-colors duration-200">
+                                    Ver no GitHub <i class="fas fa-external-link-alt ml-1 text-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                    </div>
+                </section>
+                
+            </div>
+            
+        </main>
+
+        <!-- Footer - Contato e Links -->
+        <footer id="contato" class="bg-slate-800/70 py-12 px-6 rounded-t-xl mt-12 border-t border-slate-700 text-center">
+            <h3 class="text-3xl font-bold mb-6 text-text-light">Conecte-se Comigo</h3>
+            
+            <div class="flex justify-center gap-6 sm:gap-10 mb-8">
+                
+                <!-- GitHub Link -->
+                <a href="https://github.com/herick-silva" target="_blank" rel="noopener noreferrer" 
+                    class="social-icon group flex items-center space-x-2 text-slate-400 hover:text-white transition-all duration-300">
+                    <i class="fab fa-github fa-2x transition-transform duration-300 group-hover:scale-110"></i> 
+                    <span class="text-lg hidden sm:block">GitHub</span>
+                </a>
+                
+                <!-- LinkedIn Link -->
+                <a href="https://www.linkedin.com/in/herick-ferreira-da-silva/" target="_blank" rel="noopener noreferrer" 
+                    class="social-icon group flex items-center space-x-2 text-slate-400 hover:text-blue-500 transition-all duration-300">
+                    <i class="fab fa-linkedin fa-2x transition-transform duration-300 group-hover:scale-110"></i> 
+                    <span class="text-lg hidden sm:block">LinkedIn</span>
+                </a>
+
+                <!-- Instagram Link (NOVO) -->
+                <a href="https://instagram.com/herick_462" target="_blank" rel="noopener noreferrer" 
+                    class="social-icon group flex items-center space-x-2 text-slate-400 hover:text-pink-500 transition-all duration-300">
+                    <i class="fab fa-instagram fa-2x transition-transform duration-300 group-hover:scale-110"></i> 
+                    <span class="text-lg hidden sm:block">Instagram</span>
+                </a>
+                
+            </div>
+
+            <div class="contact-info space-y-4 mb-8">
+                
+                <!-- Email -->
+                <div>
+                    <h4 class="text-xl font-semibold mb-2 text-text-light flex items-center justify-center">
+                        <i class="fas fa-envelope text-accent-blue mr-3"></i> Email:
+                    </h4>
+                    <p>
+                        <a href="mailto:herick.ferreira.silva@escola.pr.gov.br" 
+                            class="text-accent-blue hover:text-blue-400 transition-colors duration-200 text-lg underline-offset-4 hover:underline">
+                            herick.ferreira.silva@escola.pr.gov.br
+                        </a>
+                    </p>
+                </div>
+
+                <!-- Telefone -->
+                <div>
+                    <h4 class="text-xl font-semibold mb-2 text-text-light flex items-center justify-center">
+                        <i class="fas fa-phone-alt text-emerald-400 mr-3"></i> Telefone (WhatsApp):
+                    </h4>
+                    <p>
+                        <a href="tel:+554498379402" 
+                            class="text-emerald-400 hover:text-emerald-300 transition-colors duration-200 text-lg underline-offset-4 hover:underline">
+                            +55 44 9837-9402
+                        </a>
+                    </p>
+                </div>
+
+            </div>
+            
+            <p class="copyright text-sm text-slate-500 pt-4 border-t border-slate-700">© 2025 Herick Ferreira da Silva. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>

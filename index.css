@@ -1,0 +1,78 @@
+/* --- Estilos Adicionais para o Footer Profissional --- */
+
+footer {
+    text-align: center;
+    padding: 30px 20px;
+    background-color: #f8f8f8; /* Fundo leve para destacar o rodapé */
+    border-top: 2px solid #00bcd4; /* Linha de destaque na cor principal */
+    margin-top: 40px;
+}
+
+footer h3 {
+    font-size: 1.8rem;
+    color: #1a237e;
+    margin-bottom: 25px;
+}
+
+/* Container dos links sociais */
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px; /* Espaçamento entre os ícones */
+    margin-bottom: 30px;
+}
+
+/* Estilo individual para cada link social */
+.social-icon {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: #1a237e; /* Cor do ícone */
+    transition: color 0.3s ease;
+}
+
+.social-icon:hover {
+    color: #00bcd4; /* Cor de destaque no hover */
+}
+
+/* Tamanho do ícone ajustado (fa-2x já define, mas reforçamos o estilo) */
+.social-icon i {
+    font-size: 2.5rem; 
+    margin-bottom: 5px;
+}
+
+.social-icon span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.email-contato {
+    margin-top: 30px;
+}
+
+.email-contato h4 {
+    font-size: 1.1rem;
+    color: #455a64;
+    margin-bottom: 5px;
+}
+
+.email-contato a {
+    color: #00bcd4;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.email-contato a:hover {
+    color: #1a237e;
+    text-decoration: underline;
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 0.85rem;
+    color: #78909c;
+}
+
+/* --- Fim dos Estilos do Footer --- */
